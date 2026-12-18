@@ -1,0 +1,24 @@
+# MXN Science
+
+> Revista científica da Maxinutri para profissionais da saúde. Edição 01 (Volume 1, dezembro de 2026): A nova fronteira da nutrição baseada em evidências. Conteúdo em português do Brasil, com referências bibliográficas em cada matéria.
+
+Editora: Maxinutri (https://maxinutri.com.br). Contato: sac@maxinutri.com.br, SAC 0800 200 5262. Conteúdo destinado a profissionais da saúde; não substitui a orientação de um profissional.
+
+## Matérias da Edição 01
+
+- [Creatina: além da academia](https://revista.maxinutri.com.br/materias/creatina-alem-da-academia): Da bioenergética muscular à saúde cerebral e metabólica: o que a ciência mostra sobre as novas aplicações clínicas da creatina. Autoria: Camila M. Gabardo, Carolaine de Oliveira, Natália Zucoloto.
+- [Do conceito à prateleira](https://revista.maxinutri.com.br/materias/do-conceito-a-prateleira): Imersão, ideação e prototipagem: as etapas que garantem qualidade, segurança e eficácia no desenvolvimento de um suplemento alimentar. Autoria: Cleverson Vigo.
+- [Marco regulatório](https://revista.maxinutri.com.br/materias/marco-regulatorio): RDC nº 843/2024, notificação na ANVISA e estudos de estabilidade: o que mudou na regularização dos suplementos alimentares no Brasil. Autoria: Camila Beneli, Camila M. Gabardo, Julia Ghatit.
+- [N-acetilcisteína](https://revista.maxinutri.com.br/materias/n-acetilcisteina): De mucolítico a modulador da biologia redox: a evolução do conhecimento científico sobre a N-acetilcisteína e o nível atual das evidências. Autoria: Camila M. Gabardo, Carolaine de Oliveira, Natália Zucoloto.
+- [Natural Products Expo West](https://revista.maxinutri.com.br/materias/natural-products-expo-west): Tendências globais que estão moldando o futuro dos suplementos, direto da Natural Products Expo West 2026. Autoria: Eduardo Oliveira.
+- [Ômega-3](https://revista.maxinutri.com.br/materias/omega-3): Da membrana celular aos benefícios clínicos: saúde cardiovascular, metabólica, cerebral e gestacional, e o que define a qualidade do ômega-3. Autoria: Camila M. Gabardo, Carolaine de Oliveira, Natália Zucoloto.
+- [Proteínas](https://revista.maxinutri.com.br/materias/proteinas): Proteinização, qualidade proteica, sarcopenia e GLP-1: o papel clínico das proteínas para além do apelo comercial. Autoria: Camila M. Gabardo, Carolaine de Oliveira, Natália Zucoloto.
+- [Radar de Evidências](https://revista.maxinutri.com.br/materias/radar-de-evidencias): 18 estudos recentes selecionados pela MXN Science sobre GLP-1, longevidade, saúde cardiometabólica, suplementação e crononutrição. Autoria: Camila M. Gabardo.
+- [Tabela nutricional](https://revista.maxinutri.com.br/materias/tabela-nutricional): Lista de ingredientes x tabela nutricional: por que vários sais de um mineral aparecem como um único valor de mineral elementar. Autoria: Camila Beneli.
+- [Terapia com medicamentos análogos do GLP-1 e outras incretinas](https://revista.maxinutri.com.br/materias/terapia-glp-1-e-incretinas): Proteínas, creatina, fibras e CoQ10: estratégias nutricionais para preservar massa magra e funcionalidade durante a terapia com incretinas. Autoria: Camila M. Gabardo, Carolaine de Oliveira, Natália Zucoloto.
+- [Thermo Coffee com a Farmacêutica](https://revista.maxinutri.com.br/materias/thermo-coffee-com-a-farmaceutica): Nossa farmacêutica responde dúvidas frequentes sobre ingredientes, formas farmacêuticas, qualidade, estabilidade, absorção e uso de suplementos. Autoria: Camila M. Gabardo.
+
+## Revista completa
+
+- [Revista Digital, Edição 01](https://revista.maxinutri.com.br/revista-digital): a edição completa, 54 páginas, para folhear.
+- [Página inicial](https://revista.maxinutri.com.br/): apresentação da revista e índice das matérias.

@@ -350,37 +350,18 @@
     <span class="kicker">Thermo Coffee com a Farmacêutica</span>
     <h2>Tem uma dúvida? Manda para gente</h2>
     <p>Ficou com alguma dúvida sobre suplementos, ingredientes, formulações, formas de uso ou qualidade?</p>
-    <p>Envie sua pergunta para <a href="mailto:sac@maxinutri.com.br">sac@maxinutri.com.br</a></p>
+    <p>Envie sua pergunta por e-mail para o nosso SAC.</p>
     <p>Sua dúvida pode ser selecionada e respondida pela nossa farmacêutica.</p>
   </div>
-  <form class="form" data-form="duvida" novalidate>
-    <div class="fields">
-      <div class="field"><label for="d-nome">Nome</label><input id="d-nome" name="nome" required autocomplete="name"></div>
-      <div class="field"><label for="d-email">E-mail</label><input id="d-email" name="email" type="email" required autocomplete="email"></div>
-      <div class="field">
-        <label for="d-area">Área de atuação</label>
-        <select id="d-area" name="area" required>
-          <option value="">Selecione</option>
-          <option>Nutricionista</option>
-          <option>Médico(a)</option>
-          <option>Farmacêutico(a)</option>
-          <option>Educador(a) físico(a)</option>
-          <option>Outro profissional da saúde</option>
-          <option>Estudante ou pesquisador(a)</option>
-          <option>Outro</option>
-        </select>
-      </div>
-      <div class="field"><label for="d-pergunta">Sua pergunta</label><textarea id="d-pergunta" name="pergunta" rows="4" required></textarea></div>
-      <label class="check"><input type="checkbox" name="consentimento" value="sim" required> <span>Concordo com o tratamento dos meus dados para resposta à pergunta, conforme a <a href="https://maxinutri.com.br" target="_blank" rel="noopener">Política de Privacidade</a>.</span></label>
-      <button class="btn btn-primary" type="submit">Enviar pergunta</button>
-      <p class="form-error" role="alert"></p>
+  <div class="ask-card">
+    <span class="kicker">Envie sua pergunta</span>
+    <a class="ask-email" href="mailto:sac@maxinutri.com.br?subject=Pergunta%20para%20o%20Thermo%20Coffee%20com%20a%20Farmac%C3%AAutica">sac@maxinutri.com.br</a>
+    <p>Conte sua área de atuação e escreva a dúvida no corpo do e-mail.</p>
+    <div class="ask-actions">
+      <a class="btn btn-primary" href="mailto:sac@maxinutri.com.br?subject=Pergunta%20para%20o%20Thermo%20Coffee%20com%20a%20Farmac%C3%AAutica">Escrever e-mail</a>
+      <button class="btn btn-ghost" type="button" data-copy-email="sac@maxinutri.com.br">Copiar e-mail</button>
     </div>
-    <div class="form-ok" role="status">
-      <svg viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-15"/></svg>
-      <h3>Pergunta enviada!</h3>
-      <p>Obrigado. Sua dúvida pode ser selecionada e respondida pela nossa farmacêutica.</p>
-    </div>
-  </form>
+  </div>
 </section>
 </div>
     <div class="refs-wrap"><details><summary>Referências bibliográficas <span>25 referências</span></summary><ol class="refs">

@@ -515,7 +515,11 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .ask { background: var(--sand); border-radius: var(--radius); padding: 48px; display: grid; grid-template-columns: 1fr 1.1fr; gap: 40px; margin-top: 70px; }
 .ask h2 { font-family: var(--display); font-style: italic; font-weight: 640; font-size: clamp(36px, 3.4vw, 50px); line-height: 1; color: var(--green-900); letter-spacing: -.02em; }
 .ask p { margin-top: 14px; font-size: 16.5px; }
-.ask .form { padding: 30px; }
+.ask-card { background: var(--white); border-radius: var(--radius); padding: 36px; display: flex; flex-direction: column; justify-content: center; gap: 6px; }
+.ask-card .ask-email { font-family: var(--display); font-style: italic; font-weight: 600; font-size: clamp(24px, 2.4vw, 34px); color: var(--green-900); text-decoration: none; word-break: break-all; margin-top: 8px; }
+.ask-card .ask-email:hover { text-decoration: underline; }
+.ask-card p { margin-top: 6px; font-size: 15px; }
+.ask-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
 
 /* ---------- animação de entrada ---------- */
 .reveal { opacity: 0; transform: translateY(22px); transition: opacity .9s var(--ease), transform .9s var(--ease); }

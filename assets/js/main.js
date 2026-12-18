@@ -1,23 +1,5 @@
 /* MXN Science · interações do site */
 
-/* ==========================================================
-   CONFIGURAÇÃO DOS FORMULÁRIOS
-   Cole aqui o endereço (URL) que recebe os dados de cada
-   formulário: RD Station, HubSpot, Mailchimp, Google Apps
-   Script, Formspree, etc. Os dados são enviados por POST
-   (FormData).
-   - cadastro: "Receba as próximas edições"
-   - duvida:   "Tem uma dúvida? Manda pra gente"
-   Enquanto "duvida" estiver vazio, o formulário abre o
-   e-mail do leitor endereçado ao SAC. Enquanto "cadastro"
-   estiver vazio, o formulário avisa que ainda não está ativo.
-   ========================================================== */
-const FORM_ENDPOINTS = {
-  cadastro: "",
-  duvida: ""
-};
-const SAC_EMAIL = "sac@maxinutri.com.br";
-
 document.documentElement.classList.remove("no-js");
 
 /* header: borda ao rolar + barra de leitura nas matérias */
@@ -181,44 +163,12 @@ document.querySelectorAll("[data-share]").forEach(a => {
   a.href = map[a.dataset.share] || "#";
 });
 
-/* formulários */
-document.querySelectorAll("form[data-form]").forEach(form => {
-  form.addEventListener("submit", async e => {
-    e.preventDefault();
-    form.classList.remove("error");
-    if (!form.checkValidity()) { form.reportValidity(); return; }
-    const kind = form.dataset.form;
-    const endpoint = FORM_ENDPOINTS[kind];
-    const data = new FormData(form);
-    data.append("origem", location.pathname);
-    data.append("enviado_em", new Date().toISOString());
-
-    if (!endpoint) {
-      if (kind === "duvida") {
-        const body = `Nome: ${data.get("nome") || ""}\nÁrea de atuação: ${data.get("area") || ""}\n\nPergunta:\n${data.get("pergunta") || ""}`;
-        location.href = `mailto:${SAC_EMAIL}?subject=${encodeURIComponent("Pergunta para o Thermo Coffee com a Farmacêutica")}&body=${encodeURIComponent(body)}`;
-        form.classList.add("sent");
-        return;
-      }
-      console.warn("MXN Science: defina FORM_ENDPOINTS." + kind + " em assets/js/main.js para receber os cadastros.");
-      const err = form.querySelector(".form-error");
-      if (err) err.textContent = "O cadastro ainda não está ativo. Tente novamente em breve ou escreva para " + SAC_EMAIL + ".";
-      form.classList.add("error");
-      return;
-    }
-
-    const btn = form.querySelector("button[type=submit]");
-    if (btn) { btn.disabled = true; btn.dataset.label = btn.textContent; btn.textContent = "Enviando…"; }
-    try {
-      const res = await fetch(endpoint, { method: "POST", body: data, headers: { Accept: "application/json" } });
-      if (!res.ok) throw new Error(res.status);
-      form.classList.add("sent");
-    } catch (err) {
-      const box = form.querySelector(".form-error");
-      if (box) box.textContent = "Não foi possível enviar agora. Tente novamente em instantes.";
-      form.classList.add("error");
-    } finally {
-      if (btn) { btn.disabled = false; btn.textContent = btn.dataset.label; }
-    }
+/* copiar e-mail */
+document.querySelectorAll("[data-copy-email]").forEach(btn => {
+  btn.addEventListener("click", async () => {
+    const txt = btn.dataset.copyEmail, label = btn.textContent;
+    try { await navigator.clipboard.writeText(txt); btn.textContent = "E-mail copiado"; }
+    catch (e) { prompt("Copie o e-mail:", txt); return; }
+    setTimeout(() => { btn.textContent = label; }, 2200);
   });
 });

@@ -1,0 +1,200 @@
+/* ==========================================================
+   MXN Science · home como revista digital
+   Abertura → Nesta edição (3 artigos) → Toda a edição → Sobre → Rodapé
+   (carregado só na index; o restante do site usa style.css)
+   ========================================================== */
+
+/* ---------- tipografia revelada por máscara ---------- */
+[data-split] .w { display: inline-block; overflow: hidden; vertical-align: top; padding: .24em .14em .26em; margin: -.24em -.14em -.26em; }
+[data-split] .w > span { display: inline-block; transform: translateY(150%); transition: transform .95s var(--ease); transition-delay: calc(var(--i, 0) * 32ms + var(--d, 0ms)); }
+[data-split].in .w > span { transform: none; }
+
+/* ==========================================================
+   1 · ABERTURA
+   ========================================================== */
+.cover { position: relative; background: var(--cover); overflow: hidden; }
+.cover-grid {
+  display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); grid-template-rows: auto 1fr auto;
+  column-gap: 56px; min-height: min(calc(100svh - 74px - 64px), 860px); padding-top: 22px; padding-bottom: 26px;
+}
+.cover-meta {
+  grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: baseline; gap: 20px;
+  padding-bottom: 14px; border-bottom: 1px solid var(--line); font-size: 11.5px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--muted);
+  animation: fadeUp .9s .2s var(--ease) both;
+}
+.cover-meta .date { font-family: var(--display); font-size: 17px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--green-900); }
+
+.cover-copy { grid-column: 1; grid-row: 2; align-self: center; max-width: 520px; padding: 40px 0 30px; position: relative; z-index: 2; }
+.cover-kicker { display: flex; align-items: center; gap: 10px; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--green-500); margin-bottom: 18px; animation: fadeUp .9s .35s var(--ease) both; }
+.cover-kicker .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green-500); }
+.cover-copy h1 { font-family: var(--sans); font-weight: 500; text-transform: uppercase; font-size: clamp(26px, 2.5vw, 38px); line-height: 1.1; letter-spacing: .005em; color: var(--ink); }
+.cover-copy h1 em { font-style: italic; font-weight: 700; color: var(--green-900); }
+.cover-lead { margin: 22px 0 30px; font-size: 17.5px; color: var(--muted); max-width: 430px; animation: fadeUp .9s .9s var(--ease) both; }
+.cover-copy .ctas { display: flex; gap: 10px; flex-wrap: wrap; animation: fadeUp .9s 1.05s var(--ease) both; }
+
+.cover-photo {
+  grid-column: 2; grid-row: 2 / 4; justify-self: center; align-self: stretch; position: relative; margin: 26px 0 0;
+  -webkit-mask-image: linear-gradient(#000 72%, transparent 99%); mask-image: linear-gradient(#000 72%, transparent 99%);
+  width: min(100%, 430px); min-height: 360px; border-radius: 999px 999px 0 0; overflow: hidden; background: var(--stone);
+  clip-path: inset(100% 0 0 0 round 999px 999px 0 0); animation: archIn 1.4s .25s var(--ease) forwards;
+}
+.cover-photo img { position: absolute; left: 0; top: -6%; width: 100%; height: 112%; object-fit: cover; object-position: 30% 12%; transform: translate3d(0, var(--py, 0px), 0); animation: settle 2s .25s var(--ease) both; will-change: transform; }
+
+.cover-logo { grid-column: 1 / -1; grid-row: 3; position: relative; z-index: 3; width: 100%; aspect-ratio: 1686 / 196; margin-top: 8px; }
+.logo-mask { position: absolute; top: 0; bottom: 0; overflow: hidden; }
+/* o corte entre as duas partes fica no vão da arte (814 a 864 de 1686 px), sem tocar nas letras */
+.logo-mask-a { left: 0; width: 50%; }
+.logo-mask-b { left: 50%; width: 50%; }
+.logo-part { position: absolute; inset: 0; background: url("../img/logo-mxn-science.png") no-repeat; transform: translate3d(0, 110%, 0); animation: logoUp 1.2s var(--ease) forwards; }
+.logo-a { background-size: 200% 100%; background-position: 0 0; animation-delay: .15s; }
+.logo-b { background-size: 200% 100%; background-position: 100% 0; animation-delay: .3s; }
+
+@keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes archIn { to { clip-path: inset(0 0 0 0 round 999px 999px 0 0); } }
+@keyframes settle { from { scale: 1.08; } to { scale: 1; } }
+@keyframes logoUp { to { transform: none; } }
+
+/* ==========================================================
+   2 · NESTA EDIÇÃO
+   ========================================================== */
+/* linguagem visual "para o futuro": fundo neutro, grade fina, cartões claros e grafismo molecular */
+.issue {
+  --glow: #b8ec7c;
+  position: relative; padding: 104px 0 120px; overflow: hidden; color: var(--ink);
+  --leaf: #4c7526; background: #eeede9;
+}
+.issue::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(rgba(34, 55, 35, .05) 1px, transparent 1px) 0 0 / 56px 56px, linear-gradient(90deg, rgba(34, 55, 35, .05) 1px, transparent 1px) 0 0 / 56px 56px;
+  -webkit-mask-image: linear-gradient(#000, transparent 75%); mask-image: linear-gradient(#000, transparent 75%);
+}
+.issue .wrap { position: relative; }
+.issue-head { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); column-gap: 64px; align-items: end; }
+.issue-head .kicker, .issue-txt .kicker { color: var(--leaf); }
+.issue-head .kicker { grid-column: 1 / -1; margin-bottom: 18px; }
+.issue-head h2 { font-family: var(--sans); font-style: normal; font-weight: 300; font-size: clamp(38px, 4.9vw, 72px); line-height: 1.04; letter-spacing: -.035em; color: var(--green-900); }
+.issue-head h2 em { font-style: normal; font-weight: 500; color: #5c8c30; }
+.issue-head p { font-size: 17px; color: #5d5d58; max-width: 380px; padding-bottom: 8px; }
+
+.issue-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 64px; }
+.issue-item { position: relative; display: flex; }
+.issue-link {
+  position: relative; display: flex; flex-direction: column; width: 100%; color: inherit; text-decoration: none; overflow: hidden; border-radius: 24px;
+  background: var(--white); border: 1px solid rgba(34, 55, 35, .1);
+  transition: border-color .5s var(--ease), box-shadow .5s var(--ease), transform .5s var(--ease);
+}
+.issue-link:focus-visible { outline: 2px solid var(--leaf); outline-offset: 4px; border-radius: 24px; }
+
+.issue-media { position: relative; margin: 0; aspect-ratio: 5 / 4; overflow: hidden; background: #16281a; }
+.issue-media img { position: absolute; left: 0; top: -12%; width: 100%; height: 124%; object-fit: cover; transform: translate3d(0, var(--py, 0px), 0); filter: grayscale(.7) contrast(1.04); transition: scale 1.1s var(--ease), filter .7s var(--ease); will-change: transform; }
+.issue-item:nth-child(1) .issue-media img { object-position: 46% 40%; }
+.issue-item:nth-child(2) .issue-media img { object-position: 47% 30%; }
+.issue-item:nth-child(3) .issue-media img { object-position: 62% 50%; }
+/* as três fotos na mesma temperatura; a cor original volta no hover */
+.issue-media::before { content: ""; position: absolute; inset: 0; z-index: 1; background: #a3cf7a; mix-blend-mode: multiply; transition: opacity .7s var(--ease); }
+.issue-media::after { content: ""; position: absolute; inset: 0 0 -1px; z-index: 1; background: linear-gradient(rgba(20, 40, 24, .08) 25%, rgba(20, 40, 24, .72)); }
+.issue-mol { position: absolute; z-index: 2; left: 7%; right: 7%; bottom: 2%; width: 86%; height: auto; overflow: visible; filter: drop-shadow(0 0 7px rgba(184, 236, 124, .65)); }
+.issue-mol path { fill: none; stroke: var(--glow); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.issue-mol .rg { stroke-width: .9; opacity: .6; }
+.issue-mol circle { fill: #12221599; stroke: var(--glow); stroke-width: 1.5; }
+.issue-mol text { fill: #f1fbe4; font: 500 17px var(--sans); text-anchor: middle; }
+
+.issue-txt { position: relative; display: flex; flex-direction: column; flex: 1; padding: 22px 28px 28px; }
+.issue-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 20px; }
+.issue-idx { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; font-weight: 500; letter-spacing: .08em; font-variant-numeric: tabular-nums; color: #5d5d58; }
+.issue-idx i { width: 16px; height: 3px; border-radius: 2px; background: rgba(34, 55, 35, .16); }
+.issue-idx i:first-of-type { margin-left: 8px; }
+.issue-item:nth-child(1) .issue-idx i:nth-of-type(1), .issue-item:nth-child(2) .issue-idx i:nth-of-type(2), .issue-item:nth-child(3) .issue-idx i:nth-of-type(3) { background: var(--green-500); box-shadow: 0 0 8px rgba(125, 174, 73, .6); }
+.issue-title { font-family: var(--sans); font-weight: 500; font-size: clamp(24px, 2vw, 30px); line-height: 1.16; letter-spacing: -.02em; color: var(--green-900); text-wrap: balance; }
+.issue-title em { font-style: normal; font-weight: 300; color: var(--green-800); }
+.issue-sub { margin-top: 14px; font-size: 15px; line-height: 1.5; color: #5d5d58; }
+.issue-meta { display: block; margin-top: auto; padding-top: 24px; font-size: 13px; color: var(--muted); }
+.issue-cta { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 16px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 15px; font-weight: 500; color: var(--leaf); }
+.issue-cta svg { width: 17px; height: 17px; transition: transform .45s var(--ease); }
+
+@media (hover: hover) {
+  .issue-link:hover { transform: translateY(-6px); border-color: rgba(125, 174, 73, .6); box-shadow: 0 30px 60px -22px rgba(34, 55, 35, .4); }
+  .issue-link:hover .issue-media img { scale: 1.045; filter: none; }
+  .issue-link:hover .issue-media::before { opacity: 0; }
+  .issue-link:hover .issue-cta svg { transform: translateX(5px); }
+}
+
+/* entrada: o cartão sobe e a molécula se desenha */
+html:not(.no-js) .issue-item { opacity: 0; transform: translateY(28px); transition: opacity .9s var(--ease), transform .9s var(--ease); transition-delay: calc(var(--i, 0) * 120ms); }
+html:not(.no-js) .issue-item.in { opacity: 1; transform: none; }
+html:not(.no-js) .issue-mol .ln { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 2.2s var(--ease); transition-delay: calc(var(--i, 0) * 120ms + 400ms); }
+html:not(.no-js) .issue-item.in .issue-mol .ln { stroke-dashoffset: 0; }
+/* ---------- índice da edição: mais compacto ---------- */
+.library { padding-top: 88px; padding-bottom: 96px; }
+
+/* ==========================================================
+   3 · SOBRE
+   ========================================================== */
+.about { background: var(--green-900); color: rgba(251, 247, 239, .88); padding: 110px 0 120px; }
+.about-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 72px; align-items: start; }
+.about .kicker { color: var(--green-500); }
+.about h2 { margin: 18px 0 40px; color: var(--paper); font-size: clamp(40px, 4.2vw, 64px); }
+.about h2 em { display: block; color: #b9d98f; }
+.about-brand { display: inline-flex; flex-direction: column; gap: 12px; color: inherit; text-decoration: none; }
+.about-brand img { width: 170px; height: auto; filter: brightness(0) invert(1); opacity: .92; }
+.about-brand span { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; letter-spacing: .06em; opacity: .7; transition: opacity .3s; }
+.about-brand svg { width: 14px; height: 14px; }
+.about-brand:hover span { opacity: 1; }
+.about-text { font-family: var(--serif); font-size: 19px; line-height: 1.68; }
+.about-text p + p { margin-top: 1em; }
+.about-lede { font-size: clamp(22px, 1.9vw, 27px); line-height: 1.45; color: var(--paper); }
+.about-lede strong { font-weight: 600; }
+.about-more { margin-top: 34px; border-top: 1px solid var(--line-light); }
+.about-more summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; padding: 20px 0; font-family: var(--sans); font-size: 14px; font-weight: 600; letter-spacing: .04em; color: var(--paper); }
+.about-more summary::-webkit-details-marker { display: none; }
+.about-more summary i { position: relative; width: 14px; height: 14px; }
+.about-more summary i::before, .about-more summary i::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1.5px; background: currentColor; transition: transform .4s var(--ease); }
+.about-more summary i::after { transform: rotate(90deg); }
+.about-more[open] summary i::after { transform: rotate(0); }
+.about-more .more-close, .about-more[open] .more-open { display: none; }
+.about-more[open] .more-close { display: inline; }
+.about-more > div { padding-bottom: 8px; }
+.about-more .sign { margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--line-light); font-family: var(--sans); font-size: 15px; font-weight: 600; color: var(--paper); }
+.about-more summary:focus-visible { outline: 2px solid var(--green-500); outline-offset: 4px; }
+
+/* ==========================================================
+   RESPONSIVO
+   ========================================================== */
+@media (max-width: 1100px) {
+  .issue-grid { gap: 20px; }
+  .about-grid { gap: 48px; }
+}
+@media (max-width: 960px) {
+  .cover-grid { column-gap: 32px; }
+  .issue-head { grid-template-columns: 1fr; }
+  .issue-head p { margin-top: 18px; }
+  .issue-grid { grid-template-columns: 1fr 1fr; }
+  .issue-item:nth-child(3) { grid-column: 1 / -1; }
+  .about-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .cover-grid { grid-template-columns: 1fr; grid-template-rows: auto; min-height: 0; padding-top: 16px; }
+  .cover-copy { grid-column: 1; grid-row: auto; padding: 26px 0 22px; }
+  .cover-copy h1 { font-size: 25px; }
+  .cover-lead { font-size: 16px; margin: 16px 0 22px; }
+  .cover-photo { grid-column: 1; grid-row: auto; width: 100%; height: 230px; min-height: 0; margin-top: 6px; }
+  .cover-logo { grid-row: auto; margin-top: -26px; }
+
+  .issue { padding: 64px 0 80px; }
+  .issue-grid { grid-template-columns: 1fr; gap: 20px; margin-top: 40px; }
+
+  .library { padding-top: 64px; padding-bottom: 72px; }
+  .about { padding: 72px 0 80px; }
+  .about-text { font-size: 17.5px; }
+}
+
+/* ---------- movimento reduzido ---------- */
+@media (prefers-reduced-motion: reduce) {
+  [data-split] .w > span, .logo-part { transform: none !important; transition: none !important; animation: none !important; }
+  .cover-meta, .cover-kicker, .cover-lead, .cover-copy .ctas { animation: none; }
+  .cover-photo { clip-path: none; animation: none; }
+  .cover-photo img { animation: none; }
+  html:not(.no-js) .issue-item { opacity: 1; transform: none; transition: none; }
+  .issue-media img, .issue-link, .issue-mol .ln { transition: none; animation: none; }
+  .issue-mol .ln { stroke-dashoffset: 0 !important; }
+}
